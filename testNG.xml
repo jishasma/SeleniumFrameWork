@@ -1,0 +1,25 @@
+<!-- -->
+<suite parallel ="tests" name ="suite">
+<groups>
+<run>
+<include name ="testGroup"/>
+
+</run>
+</groups>
+
+
+
+<test thread-count ="8" name ="tests">
+<classes>
+<class name ="tests.LoginTest"/>
+</classes>
+
+</test>
+
+<test thread-count ="8" name ="test2">
+<classes>
+<class name ="tests.LoginTest2"/>
+</classes>
+
+</test>
+</suite>
