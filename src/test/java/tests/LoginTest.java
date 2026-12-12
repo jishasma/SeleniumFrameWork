@@ -21,6 +21,7 @@ public class LoginTest extends BaseTest {
 	loginPage.enterPassword(hmap1.get("pwd"));
 	loginPage.clickLogin();
 	String triltle =driver.getTitle();
+	System.out.println("From develop branch");
 	}
 	
 	
